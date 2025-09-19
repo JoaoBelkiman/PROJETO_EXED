@@ -1,0 +1,15 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+    xmlns:form="sap.ui.layout.form">
+    <Page id="dadosPessoaisPage" title="Meus Dados Pessoais" showHeader="true">
+        <content>
+            <form:SimpleForm layout="ResponsiveGridLayout">
+                <Label text="Nome Completo" />
+                <Text text="Nome" />
+                <Label text="Data de Nascimento" />
+                <Text text="DataNasc" />
+                </form:SimpleForm>
+        </content>
+    </Page>
+</core:FragmentDefinition>

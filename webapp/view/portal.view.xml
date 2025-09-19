@@ -1,0 +1,49 @@
+<mvc:View controllerName="portaldho.controller.portal"
+        xmlns:mvc="sap.ui.core.mvc"
+	    xmlns="sap.m"
+        xmlns:tnt="sap.tnt"
+        xmlns:core="sap.ui.core"
+        xmlns:layout="sap.ui.layout"
+	    height="100%">
+    
+<tnt:ToolPage id="toolPage">
+        <tnt:header>
+            <tnt:ToolHeader>
+                <Button
+                    icon="sap-icon://menu2"
+                    type="Transparent"
+                    press=".onSideNavButtonPress" />
+                <Title text="Portal DHO" />
+                <ToolbarSpacer />
+                <Avatar initials="DU" displaySize="XS" press=".onAvatarPress"/>
+                <Text text="{usuarioLogado>/Nome}"/>
+            </tnt:ToolHeader>
+        </tnt:header>
+
+        <tnt:sideContent>
+            <tnt:SideNavigation id="sideNavigation2" selectedKey="walked" expanded="true" itemSelect=".onItemSelect">
+            <tnt:NavigationList>
+                <tnt:NavigationListItem visible="true" text="Meus Dados" icon="sap-icon://account" key="0002"/>
+                <tnt:NavigationListItem visible="true" text="Dependentes" icon="sap-icon://family-protection" key="0002"/>
+                <tnt:NavigationListItem visible="true" text="Documentos" icon="sap-icon://documents" key="0003"/>
+                <tnt:NavigationListItem visible="true" text="Endereço" icon="sap-icon://map" key="0004"/>
+                <tnt:NavigationListItem visible="true" text="Formacao Pessoal" icon="sap-icon://study-leave" key="0005"/>
+                <tnt:NavigationListItem visible="true" text="Declarações" icon="sap-icon://newspaper" key="0006"/>
+                <tnt:NavigationListItem visible="true" text="Férias" icon="sap-icon://general-leave-request" >
+                    <tnt:NavigationListItem text="Solicitação" />
+                    <tnt:NavigationListItem text="Aprovacão" />
+                </tnt:NavigationListItem>
+                <!-- <tnt:NavigationListItem visible="true"  text="Solicitação de Férias" icon="sap-icon://create-leave-request" /> -->
+                <tnt:NavigationListItem visible="true" text="Solicitação de Recesso Escolar" icon="sap-icon://learning-assistant" />
+                <!-- <tnt:NavigationListItem visible="true"  text="Aprovacão de Férias" icon="sap-icon://general-leave-request" /> -->
+                <tnt:NavigationListItem visible="true" text="Recibos" icon="sap-icon://receipt" />
+                <tnt:NavigationListItem visible="true" text="Beneficios" icon="sap-icon://leads" />
+            </tnt:NavigationList>
+        </tnt:SideNavigation>
+        </tnt:sideContent>
+
+        <tnt:mainContents>
+            <App id="navContainer" />
+        </tnt:mainContents>
+    </tnt:ToolPage>
+</mvc:View>
